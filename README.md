@@ -1,1 +1,1 @@
-# Session-
+This Folder is for prcatice session of git & github
