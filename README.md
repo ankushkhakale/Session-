@@ -1,1 +1,2 @@
-This Folder is for prcatice session of git & github
+Yogini and ritesh are good guys:)
+Pratiksha & roshan also.
