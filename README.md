@@ -1,2 +1,1 @@
-Yogini and ritesh are good guys:)
-Pratiksha & roshan also.
+This repo is for practical session purpose 
